@@ -10,7 +10,7 @@ Welcome to the OpenKCsauce wiki!
 프로젝트 : 간단한게임 만들기
 
 팀원들  GITHUB 주소:  
-[은민](Eun-Min.github.io)
-[영준](young6900.github.io)
-[준우](popple1101.github.io)
-[동현](kimDDong.github.io)  
+[은민](https://Eun-Min.github.io)
+[영준](https://young6900.github.io)
+[준우](https://popple1101.github.io)
+[동현](https://kimDDong.github.io)  
