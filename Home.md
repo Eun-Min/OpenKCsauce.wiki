@@ -5,9 +5,9 @@ Welcome to the OpenKCsauce wiki!
 김준우  
 김동현  
   
-언어 : X
+언어 : 자바
 
-프로젝트 :
+프로젝트 : 간단한게임 만들기
 
 팀원들  GITHUB 주소:  
 은민 : Eun-Min.github.io  
