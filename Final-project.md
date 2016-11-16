@@ -1,5 +1,5 @@
  #h1 Project : Text based RPG       
--used language : C 
+-used language : C    
 we are in attendance at Hanyang university
 
 - Introduction of project    
