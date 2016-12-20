@@ -1,13 +1,14 @@
 Welcome to the OpenKCsauce wiki!
 
-박은민  
+프로젝트 : 텍스트 기반 RPG 게임
+
+팀원 :
+박은민 
 고영준  
 김준우  
 김동현  
   
-언어 : 자바
-
-프로젝트 : 간단한게임 만들기
+언어 : C
 
 팀원들  GITHUB 주소:  
 [은민](https://Eun-Min.github.io)
